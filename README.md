@@ -1,4 +1,4 @@
-# Bonsai-2-27B evaluation pipeline (v2)
+# Bonsai-2-27B Benchmark Evaluation Pipeline
 
 A resource-aware, sharded benchmark for **Ternary-Bonsai-2-27B** running locally under `llama-server` on free GitHub-hosted runners.
 Stdlib-only Python (Pillow only for the vision shard, matplotlib optional for charts). No paid APIs, no model files in Git.
